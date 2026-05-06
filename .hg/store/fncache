@@ -1,0 +1,10 @@
+data/config/settings.py.i
+data/.env-sample.i
+data/core/email_processor.py.i
+data/services/email_service.py.i
+data/services/tryton_service.py.i
+data/models/email_message.py.i
+data/services/ai_service.py.i
+data/ui/main_window.py.i
+data/main.py.i
+data/.hgignore.i
